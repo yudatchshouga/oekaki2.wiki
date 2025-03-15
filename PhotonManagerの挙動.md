@@ -19,3 +19,11 @@
 ■誰かが退出した場合
 
 ・OnPlayerLeftRoom
+
+■自分が退出した場合
+
+・OnClickLeave(退出ボタン起因)
+
+・OnLeftRoom
+
+・OnConnectedToMaster
